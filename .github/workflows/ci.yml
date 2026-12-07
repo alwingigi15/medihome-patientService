@@ -1,3 +1,4 @@
+
 name: Go CI
 
 on:
@@ -28,6 +29,7 @@ jobs:
           if [ -n "$files" ]; then
             echo "These Go files need gofmt:"
             echo "$files"
+            echo "Run: gofmt -w ."
             exit 1
           fi
 
